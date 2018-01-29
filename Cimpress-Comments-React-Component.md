@@ -1,0 +1,1 @@
+This is a client component, making it much easier to leverage cimpress comment service.
